@@ -1,0 +1,18 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.suo
+__pycache__/
+*.blend
+*.blend1
+docs/superpowers/
+
+# Only original assets are published. Epic sample content must be imported locally (see README).
+Content/*
+!Content/Audio/
+!Content/Maps/
+!Content/Materials/
+!Content/Mech/
